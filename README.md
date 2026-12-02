@@ -1,6 +1,6 @@
 # Ved Bhanushali
 
-**Senior Software Engineer** — voice AI platforms, multi-tenant SaaS, and AWS infrastructure.
+**Senior Software Engineer** — Voice AI platforms, Multi-tenant SaaS, and AWS infrastructure.
 
 Independent engineer who takes products from zero to production: realtime systems, operator tooling, docs, marketing surfaces, and the Terraform that runs them.
 
@@ -39,7 +39,9 @@ Next.js 15 (App Router), TypeScript, Tailwind, Prisma/Postgres forms — hosted 
 
 ## Prior experience
 
-**Beehively** — Full-stack / AI product engineering (web & mobile, LLM-assisted workflows) · **Motorola Solutions** — Software Engineering Intern
+**Beehively** — Full-stack / AI product engineering (web & mobile, LLM-assisted workflows) 
+
+**Motorola Solutions** — Software Engineering Intern
 
 ---
 
@@ -70,12 +72,3 @@ TypeScript · Python · React · Next.js · FastAPI · PostgreSQL · Redis · AW
 - **LinkedIn:** [linkedin.com/in/ved-k-bhanushali](https://linkedin.com/in/ved-k-bhanushali)
 - **X:** [x.com/vedbhanushxli](https://x.com/vedbhanushxli)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ved-k-bhanushali)
-[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/vedbhanushxli)
-
----
-
-<p align="left">
-  <img height="140" src="https://github-readme-stats.vercel.app/api?username=Vedbhanushali&theme=transparent&hide_border=true&include_all_commits=false&count_private=false" alt="GitHub stats" />
-  <img height="140" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vedbhanushali&theme=transparent&hide_border=true&layout=compact&include_all_commits=false&count_private=false" alt="Top languages" />
-</p>
